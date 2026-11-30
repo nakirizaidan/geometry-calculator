@@ -13,10 +13,11 @@ Modular Programming.
 
 ## Tim Pengembang
 
-- Developer 1: Leader dan Modul Persegi
-- Developer 2: Modul Persegi Panjang
-- Developer 3: Modul Segitiga
-- Developer 4: Modul Lingkaran
+- Developer 1: Leader
+- Developer 2: Modul Persegi
+- Developer 3: Modul Persegi Panjang
+- Developer 4: Modul Segitiga
+- Developer 5: Modul Lingkaran
 
 ## Cara Menjalankan Program
 
